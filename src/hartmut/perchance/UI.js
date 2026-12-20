@@ -31,7 +31,8 @@
             ? Weekend
             : h < 8 || h > 19 
             ? OffHours
-            : WorkingHours;
+            //: WorkingHours;
+            : OffHours;
   }
   
   function dateToFilename(d) {

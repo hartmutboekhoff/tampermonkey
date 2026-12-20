@@ -40,7 +40,7 @@ Installed scripts update themselves: Tampermonkey checks for a new version perio
 | github | UI Verbesserungen für github | 4 | [Install / update](https://raw.githubusercontent.com/hartmutboekhoff/tampermonkey/version-2/src/hartmut/github/main.user.js) |
 | Kinoprogramm | UI Verbesserungen für Kinoprogramm in Berlin | 2 | [Install / update](https://raw.githubusercontent.com/hartmutboekhoff/tampermonkey/version-2/src/hartmut/berlin-kino/main.user.js) |
 | Microsoft Dokumentation | UI Verbesserungen für Microsoft Dokumentation | 1 | [Install / update](https://raw.githubusercontent.com/hartmutboekhoff/tampermonkey/version-2/src/hartmut/ms-docs/main.user.js) |
-| Perchance | UI Verbesserungen für Perchance | 2 | [Install / update](https://raw.githubusercontent.com/hartmutboekhoff/tampermonkey/version-2/src/hartmut/perchance/main.user.js) |
+| Perchance | UI Verbesserungen für Perchance | 3 | [Install / update](https://raw.githubusercontent.com/hartmutboekhoff/tampermonkey/version-2/src/hartmut/perchance/main.user.js) |
 | Postbank | UI Verbesserungen für Postbank | 1 | [Install / update](https://raw.githubusercontent.com/hartmutboekhoff/tampermonkey/version-2/src/hartmut/postbank/main.user.js) |
 | Quanta Magazine | UI Verbesserungen für Quanta Magazine | 1 | [Install / update](https://raw.githubusercontent.com/hartmutboekhoff/tampermonkey/version-2/src/hartmut/quanta-magazine/main.user.js) |
 | stackoverflow | UI Verbesserungen für stackoverflow.com | 1 | [Install / update](https://raw.githubusercontent.com/hartmutboekhoff/tampermonkey/version-2/src/hartmut/stackoverflow/main.user.js) |
